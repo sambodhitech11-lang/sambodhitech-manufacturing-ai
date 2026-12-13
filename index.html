@@ -129,10 +129,10 @@ form.addEventListener('submit',function(e){
  const industry=String(data.get('industry')||'').trim();
  const marketing=document.getElementById('marketing').checked;
  // The downloadable resource is delivered locally. Connect a secure form endpoint/CRM before publishing to collect leads online.
- const pdfUrl='SambodhiTech_Production_Delay_Prevention_Checklist.pdf';
- const a=document.createElement('a');a.href=pdfUrl;a.download='SambodhiTech_Production_Delay_Prevention_Checklist.pdf';document.body.appendChild(a);a.click();a.remove();
+ const pdfUrl='checklist.html';
+ const a=document.createElement('a');a.href=pdfUrl;a.target='_blank';document.body.appendChild(a);a.click();a.remove();
  msg.className='form-message success show';
- msg.textContent='Your checklist download should begin now. Thank you, '+name+'. For a live website, connect this form to your CRM or email platform before publishing so submissions are securely recorded.';
+ msg.textContent='Your checklist is opening in a new tab. Thank you, '+name+'. This demo form does not store submissions online; connect a secure CRM or form service to capture leads.';
  // Create an email draft as a manual fallback; it does not transmit automatically.
  const subject=encodeURIComponent('New checklist request - '+company);
  const body=encodeURIComponent('Name: '+name+'\\nBusiness email: '+email+'\\nCompany: '+company+'\\nIndustry: '+industry+'\\nOptional marketing consent: '+(marketing?'Yes':'No'));
